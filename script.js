@@ -92,14 +92,13 @@ const countObserver = new IntersectionObserver(
 
 counters.forEach(c => countObserver.observe(c));
 
-// Contact form
+// Contact form (placeholder — no backend connected yet)
 document.getElementById('contact-form').addEventListener('submit', e => {
   e.preventDefault();
   const btn = e.target.querySelector('button');
-  btn.textContent = 'Message Sent!';
-  btn.style.background = '#22c55e';
-  btn.style.borderColor = '#22c55e';
-  e.target.reset();
+  btn.textContent = 'Coming Soon!';
+  btn.style.background = '#f59e0b';
+  btn.style.borderColor = '#f59e0b';
   setTimeout(() => {
     btn.textContent = 'Send Message';
     btn.style.background = '';
